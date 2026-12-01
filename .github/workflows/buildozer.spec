@@ -1,4 +1,4 @@
-a[app]
+[app]
 title = FURIA
 package.name = furiabrowser
 package.domain = com.furiabrowser
